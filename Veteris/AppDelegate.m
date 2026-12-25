@@ -616,10 +616,12 @@ static UIImage *VeterisTintedImage(UIImage *image, UIColor *color) {
 
     [[UIView appearance] setTintColor:ipearMint];
     [[UINavigationBar appearance] setBarStyle:UIBarStyleBlack];
+    [[UINavigationBar appearance] setBackgroundImage:nil forBarMetrics:UIBarMetricsDefault];
     [[UINavigationBar appearance] setBarTintColor:ipearSurface];
     [[UINavigationBar appearance] setTintColor:ipearMint];
     [[UINavigationBar appearance] setTitleTextAttributes:@{NSForegroundColorAttributeName: ipearText}];
     [[UITabBar appearance] setBarStyle:UIBarStyleBlack];
+    [[UITabBar appearance] setBackgroundImage:nil];
     [[UITabBar appearance] setBarTintColor:ipearSurface];
     [[UITabBar appearance] setTintColor:ipearMint];
     [[UITableView appearance] setBackgroundColor:ipearBackground];
