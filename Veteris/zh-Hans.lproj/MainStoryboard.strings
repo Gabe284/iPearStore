@@ -29,7 +29,7 @@
 "J2N-Td-IDM.segmentTitles[1]" = "队列";
 
 /* Class = "IBUILabel"; text = "Welcome to Veteris!"; ObjectID = "MOD-TI-LhA"; */
-"MOD-TI-LhA.text" = "欢迎使用 Veteris！";
+"MOD-TI-LhA.text" = "欢迎使用 iPear Store！";
 
 /* Class = "IBUINavigationItem"; title = "Category"; ObjectID = "OBp-pO-WaV"; */
 "OBp-pO-WaV.title" = "分类";
