@@ -604,11 +604,21 @@ static UIImage *VeterisTintedImage(UIImage *image, UIColor *color) {
     UIColor *ipearMint = [UIColor colorWithRed:143.0/255.0 green:255.0/255.0 blue:192.0/255.0 alpha:1.0];
     UIColor *ipearBackground = [UIColor colorWithRed:3.0/255.0 green:10.0/255.0 blue:6.0/255.0 alpha:1.0];
     UIColor *ipearSurface = [UIColor colorWithRed:7.0/255.0 green:18.0/255.0 blue:11.0/255.0 alpha:1.0];
+    UIColor *ipearText = [UIColor colorWithRed:237.0/255.0 green:247.0/255.0 blue:240.0/255.0 alpha:1.0];
+
     [[UIView appearance] setTintColor:ipearMint];
+    [[UINavigationBar appearance] setBarStyle:UIBarStyleBlack];
+    [[UINavigationBar appearance] setBarTintColor:ipearSurface];
+    [[UINavigationBar appearance] setTintColor:ipearMint];
+    [[UINavigationBar appearance] setTitleTextAttributes:@{NSForegroundColorAttributeName: ipearText}];
+    [[UITabBar appearance] setBarStyle:UIBarStyleBlack];
+    [[UITabBar appearance] setBarTintColor:ipearSurface];
+    [[UITabBar appearance] setTintColor:ipearMint];
     [[UITableView appearance] setBackgroundColor:ipearBackground];
     [[UITableView appearance] setSeparatorColor:[UIColor colorWithRed:30.0/255.0 green:58.0/255.0 blue:42.0/255.0 alpha:1.0]];
     [[UITableViewCell appearance] setBackgroundColor:ipearSurface];
     [[UISearchBar appearance] setBarTintColor:ipearBackground];
+    [[UISearchBar appearance] setTintColor:ipearMint];
     self.window.backgroundColor = ipearBackground;
     NSArray *currentViewControllers = ((UITabBarController *)self.window.rootViewController).viewControllers;
     UINavigationController *categoriesNaviController = (UINavigationController *)[self viewControllerWithIdentifier:@"CategoriesTableViewController" inViewControllers:currentViewControllers];
