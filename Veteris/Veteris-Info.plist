@@ -17,7 +17,7 @@
 				<string>Icon-60@2x.png</string>
 			</array>
 			<key>CFBundleTypeName</key>
-			<string>iPhone Application</string>
+			<string>iOS Application Package</string>
 			<key>CFBundleTypeRole</key>
 			<string>Viewer</string>
 			<key>LSHandlerRank</key>
