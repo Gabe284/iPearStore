@@ -548,6 +548,14 @@ static UIImage *VeterisTintedImage(UIImage *image, UIColor *color) {
     topAppsNaviController.tabBarItem = [[UITabBarItem alloc] initWithTitle:NSLocalizedString(@"Top 25", nil) image:top25TabIcon tag:0];
     topAppsNaviController.tabBarItem.title = NSLocalizedString(@"Top 25", nil);
     NSMutableArray *viewControllers = [NSMutableArray arrayWithArray:((UITabBarController *)self.window.rootViewController).viewControllers];
+
+    // iPear Store is a curated distribution client; do not expose Veteris's
+    // legacy app-cracking tab in the rebranded storefront.
+    UIViewController *legacyCrackController = [self viewControllerWithIdentifier:@"CrackTableViewController" inViewControllers:viewControllers];
+    if (legacyCrackController != nil) {
+        [viewControllers removeObject:legacyCrackController];
+    }
+
     [viewControllers insertObject:queuedNaviController atIndex:2];
     [viewControllers insertObject:favoritesNaviController atIndex:4];
     [viewControllers insertObject:randomAppsNaviController atIndex:7];
@@ -628,9 +636,6 @@ static UIImage *VeterisTintedImage(UIImage *image, UIColor *color) {
     UINavigationController *topAppsTabController = (UINavigationController *)[self viewControllerWithIdentifier:VeterisTop25TabIdentifier inViewControllers:currentViewControllers];
     topAppsTabController.title = NSLocalizedString(@"Top 25", nil);
     topAppsTabController.tabBarItem.title = NSLocalizedString(@"Top 25", nil);
-    UINavigationController *crackNaviController = (UINavigationController *)[self viewControllerWithIdentifier:@"CrackTableViewController" inViewControllers:currentViewControllers];
-    crackNaviController.title = NSLocalizedString(@"Crack", @"Crack");
-    crackNaviController.tabBarItem.title = NSLocalizedString(@"Crack", @"Crack");
     UINavigationController *featuredNaviController = (UINavigationController *)[self viewControllerWithIdentifier:@"FeaturedTableViewController" inViewControllers:currentViewControllers];
     featuredNaviController.title = NSLocalizedString(@"Featured", @"Featured");
     // Register for crash handling
