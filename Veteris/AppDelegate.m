@@ -600,7 +600,16 @@ static UIImage *VeterisTintedImage(UIImage *image, UIColor *color) {
     [((UITabBarController *)self.window.rootViewController) moreNavigationController].delegate = self;
     [themeManager applyTintToTabBars];
     [themeManager applyTintToNavigationBars];
-    self.window.backgroundColor = [UIColor whiteColor];
+
+    UIColor *ipearMint = [UIColor colorWithRed:143.0/255.0 green:255.0/255.0 blue:192.0/255.0 alpha:1.0];
+    UIColor *ipearBackground = [UIColor colorWithRed:3.0/255.0 green:10.0/255.0 blue:6.0/255.0 alpha:1.0];
+    UIColor *ipearSurface = [UIColor colorWithRed:7.0/255.0 green:18.0/255.0 blue:11.0/255.0 alpha:1.0];
+    [[UIView appearance] setTintColor:ipearMint];
+    [[UITableView appearance] setBackgroundColor:ipearBackground];
+    [[UITableView appearance] setSeparatorColor:[UIColor colorWithRed:30.0/255.0 green:58.0/255.0 blue:42.0/255.0 alpha:1.0]];
+    [[UITableViewCell appearance] setBackgroundColor:ipearSurface];
+    [[UISearchBar appearance] setBarTintColor:ipearBackground];
+    self.window.backgroundColor = ipearBackground;
     NSArray *currentViewControllers = ((UITabBarController *)self.window.rootViewController).viewControllers;
     UINavigationController *categoriesNaviController = (UINavigationController *)[self viewControllerWithIdentifier:@"CategoriesTableViewController" inViewControllers:currentViewControllers];
     categoriesNaviController.title = NSLocalizedString(@"Categories", @"Categories");

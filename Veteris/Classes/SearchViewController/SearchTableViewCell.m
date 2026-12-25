@@ -14,7 +14,7 @@
 - (id)initWithStyle:(UITableViewCellStyle)style reuseIdentifier:(NSString *)reuseIdentifier {
     self = [super initWithStyle:style reuseIdentifier:reuseIdentifier];
     if (self) {
-        self.backgroundColor = [UIColor colorWithRed:0.8419164419 green:0.8418912888 blue:0.8419055343 alpha:1.0];
+        self.backgroundColor = [UIColor colorWithRed:16.0/255.0 green:35.0/255.0 blue:24.0/255.0 alpha:1.0];
 
         self.backgroundImageView = [[UIImageView alloc] initWithFrame:CGRectZero];
         self.backgroundImageView.image = [UIImage imageNamed:@"AppCellBG.png"];
@@ -31,7 +31,7 @@
         self.activityIndicator.hidesWhenStopped = YES;
         self.activityIndicator.activityIndicatorViewStyle = UIActivityIndicatorViewStyleWhiteLarge;
         if ([self.activityIndicator respondsToSelector:@selector(setColor:)]) {
-            self.activityIndicator.color = [UIColor colorWithWhite:0.33333333333333331 alpha:1.0];
+            self.activityIndicator.color = [UIColor colorWithRed:143.0/255.0 green:255.0/255.0 blue:192.0/255.0 alpha:1.0];
         }
 
         self.developerNameLabel = [self subtitleLabel];
@@ -45,8 +45,8 @@
         self.getLabel.backgroundColor = [UIColor clearColor];
         self.getLabel.alpha = 0.60000002384185791;
         self.getLabel.font = [UIFont boldSystemFontOfSize:14.0];
-        self.getLabel.textColor = [UIColor colorWithRed:0.2784313725 green:0.2784313725 blue:0.2784313725 alpha:1.0];
-        self.getLabel.shadowColor = [UIColor whiteColor];
+        self.getLabel.textColor = [UIColor colorWithRed:143.0/255.0 green:255.0/255.0 blue:192.0/255.0 alpha:1.0];
+        self.getLabel.shadowColor = [UIColor colorWithRed:3.0/255.0 green:10.0/255.0 blue:6.0/255.0 alpha:0.85];
         self.getLabel.shadowOffset = CGSizeMake(0.0, 1.0);
         self.getLabel.lineBreakMode = NSLineBreakByTruncatingTail;
         self.getLabel.text = @"GET";
@@ -55,8 +55,8 @@
         self.appNameLabel = [[UILabel alloc] initWithFrame:CGRectZero];
         self.appNameLabel.backgroundColor = [UIColor clearColor];
         self.appNameLabel.font = [UIFont boldSystemFontOfSize:17.0];
-        self.appNameLabel.textColor = [UIColor colorWithRed:0.27843137254901962 green:0.27843137254901962 blue:0.27843137254901962 alpha:1.0];
-        self.appNameLabel.shadowColor = [UIColor whiteColor];
+        self.appNameLabel.textColor = [UIColor colorWithRed:237.0/255.0 green:247.0/255.0 blue:240.0/255.0 alpha:1.0];
+        self.appNameLabel.shadowColor = [UIColor colorWithRed:3.0/255.0 green:10.0/255.0 blue:6.0/255.0 alpha:0.85];
         self.appNameLabel.shadowOffset = CGSizeMake(0.0, 1.0);
         self.appNameLabel.lineBreakMode = NSLineBreakByTruncatingTail;
         self.appNameLabel.numberOfLines = 0;
@@ -76,8 +76,8 @@
     label.backgroundColor = [UIColor clearColor];
     label.alpha = 0.75;
     label.font = [UIFont fontWithName:@"Helvetica" size:11.0];
-    label.textColor = [UIColor colorWithRed:0.53725490196078429 green:0.53725490196078429 blue:0.53725490196078429 alpha:1.0];
-    label.shadowColor = [UIColor whiteColor];
+    label.textColor = [UIColor colorWithRed:157.0/255.0 green:178.0/255.0 blue:163.0/255.0 alpha:1.0];
+    label.shadowColor = [UIColor colorWithRed:3.0/255.0 green:10.0/255.0 blue:6.0/255.0 alpha:0.7];
     label.shadowOffset = CGSizeMake(0.0, 1.0);
     label.lineBreakMode = NSLineBreakByTruncatingTail;
     label.minimumFontSize = 5.0;

@@ -1,48 +1,53 @@
-<p align="center">
-  <img width="120" height="120" alt="icon" src="https://github.com/user-attachments/assets/4c5a61f8-6028-47ee-a4ae-7467e2ac0ad4" />
-</p>
+# iPear Store
 
-<h1 align="center">Veteris</h1>
+**iPear Store** is a legacy-iOS application storefront project, initially targeting the iPhone 4S (iPhone4,1 / N94AP / ARMv7) running iOS 9.3.6.
 
-<p align="center">
-  Welcome back!
-</p>
+The app is based on the open-source Veteris iOS client and is being rebranded around the visual identity already developed in [iPearWeb](https://github.com/Gabe284/iPearWeb). This first pass establishes the iPear app identity, icon artwork, and dark forest/mint interface theme.
 
-<p align="center">
-  <a href="https://repo.victorlobe.me">
-    <img alt="Download" src="https://img.shields.io/badge/download-repo.victorlobe.me-blue?logo=apple" />
-  </a>
-  <a href="https://veteris.victorlobe.me">
-    <img alt="Website" src="https://img.shields.io/badge/website-veteris.victorlobe.me-007AFF" />
-  </a>
-  <img alt="License" src="https://img.shields.io/badge/license-GPL--2.0-green">
-</p>
+## Project status
 
----
+- [x] Forked the Veteris client source.
+- [x] Applied the first iPear visual and app-identity pass.
+- [ ] Build and inspect the app using a compatible legacy iOS SDK/toolchain.
+- [ ] Verify launch, navigation, memory use, and rendering on a physical iPhone 4S / iOS 9.3.6.
+- [ ] Replace inherited catalog integration with the independently documented iPear catalog client.
+- [ ] Validate the complete IPA installation, update, failure-recovery, and rollback workflow.
 
-## Overview
+This branch is a **visual rebrand**, not a claim that the independent catalog or installer is complete. It is not yet a device-tested release.
 
-Welcome back! Veteris is back online with a significantly expanded catalog of classic iOS apps!
+## Design system
 
-## Installation
+| Role | Color |
+|---|---|
+| Main background | `#030A06` |
+| Raised surface | `#07120B` |
+| Card surface | `#102318` |
+| Primary text | `#EDF7F0` |
+| Secondary text | `#9DB2A3` |
+| Mint accent | `#8FFFC0` |
 
-Add `https://repo.victorlobe.me` to Cydia and install **Veteris**.
+The app icon uses an original pear silhouette without a bite motif. See [BRANDING.md](BRANDING.md) for asset provenance, design notes, and the preliminary name/mark review.
 
-The project website is available at `https://veteris.victorlobe.me`.
+## Target and build baseline
 
-## Requirements
+The inherited Xcode project uses an iOS 5.0 deployment target and includes ARMv7 build support. Those settings make the target worth testing, but do not establish that the current branch builds reproducibly or runs correctly on iOS 9.3.6.
 
-- Jailbroken iPhone, iPad, or iPod touch
-- iOS 5.0 or newer
-- AppSync
-- Veteris Helper, installed automatically as a dependency
+The iPhone 4S is an ARMv7 device. ARMv7s-only and ARM64-only binaries are not acceptable for the initial target.
 
-## Credits
+## Upstream credits and license
 
-Veteris was originally created by **Electimon**.
+This repository is a derivative work of **Veteris**.
 
-This revival is maintained by **Victor Lobe**.
+- Original Veteris project: **Electimon**
+- Current upstream revival/maintenance: **Victor Lobe**
+- Upstream source: [victorlobe/Veteris](https://github.com/victorlobe/Veteris)
+- License: **GNU General Public License v2.0** (see [LICENSE](LICENSE))
 
-## License
+The upstream license and copyright notices remain preserved. Changes and distributed derivative builds must comply with GPL-2.0, including the corresponding-source obligations. The iPear name and artwork do not imply endorsement by, or affiliation with, the original Veteris maintainers.
 
-GPL 2.0
+## Related projects
+
+- [iPearWeb](https://github.com/Gabe284/iPearWeb) — firmware portal and visual identity source.
+- [iphone4skernel](https://github.com/Gabe284/iphone4skernel) — iPhone 4S kernel and custom IPSW research.
+- [SessionLegacyiOS](https://github.com/Gabe284/SessionLegacyiOS) — planned first-party catalog app.
+- [legacySnapChatiOS](https://github.com/Gabe284/legacySnapChatiOS) — planned first-party catalog app.

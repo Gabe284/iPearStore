@@ -313,12 +313,12 @@ static NSArray *ThemeBarSpecKeys(NSString *key, ThemeBarContext context) {
         return @{};
     }
     UIColor *stockIOSTint = [UIColor colorWithRed:0.0 green:0.478 blue:1.0 alpha:1.0];
-    UIColor *defaultTint = [UIColor darkGrayColor];
+    UIColor *defaultTint = UIColorFromRGB(0x8FFFC0);
     NSArray *defaultGradient = @[
-        (id)UIColorFromRGB(0x2C2C2C).CGColor,
-        (id)UIColorFromRGB(0x1E1E1E).CGColor,
-        (id)UIColorFromRGB(0x121212).CGColor,
-        (id)UIColorFromRGB(0x000000).CGColor
+        (id)UIColorFromRGB(0x102318).CGColor,
+        (id)UIColorFromRGB(0x07120B).CGColor,
+        (id)UIColorFromRGB(0x030A06).CGColor,
+        (id)UIColorFromRGB(0x020604).CGColor
     ];
     UIColor *jungleTint = [UIColor colorWithRed:0.30 green:0.55 blue:0.22 alpha:1.0];
     NSArray *jungleGradient = @[
@@ -420,7 +420,7 @@ static NSArray *ThemeBarSpecKeys(NSString *key, ThemeBarContext context) {
     ];
     NSMutableDictionary *themes = [NSMutableDictionary dictionaryWithDictionary:@{
         @"StockIOS": [self themeInfoWithName:@"Stock iOS" tintColor:stockIOSTint gradientColors:@[] tabBarUsesGradient:NO usesSystemAppearance:YES],
-        @"Default": [self themeInfoWithName:@"Midnight (Standard)" tintColor:defaultTint gradientColors:defaultGradient],
+        @"Default": [self themeInfoWithName:@"iPear Night" tintColor:defaultTint gradientColors:defaultGradient],
         @"Jungle": [self themeInfoWithName:@"Jungle" tintColor:jungleTint gradientColors:jungleGradient],
         @"Frost": [self themeInfoWithName:@"Frost" tintColor:frostTint gradientColors:frostGradient],
         @"Cherry": [self themeInfoWithName:@"Cherry Blossom" tintColor:cherryTint gradientColors:cherryGradient],
@@ -496,7 +496,7 @@ static NSArray *ThemeBarSpecKeys(NSString *key, ThemeBarContext context) {
 
 - (UIColor*)homeShimmerColorForCurrentTheme {
     if (![self deviceSupportsThemes] || [currentTheme isEqualToString:@"Default"]) {
-        return [UIColor purpleColor];
+        return UIColorFromRGB(0x8FFFC0);
     }
     UIColor *homeColor = [[themeInfo objectForKey:currentTheme] objectForKey:@"homeColor"];
     if (homeColor != nil) {

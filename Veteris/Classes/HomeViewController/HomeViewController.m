@@ -532,7 +532,7 @@ static CGFloat const VeterisHomeBadgeOffsetY = 21.0 - 20.0;
     if ([[notification object] isEqualToString:VeterisLanguageOverrideKey]) {
         [VAPIHelper applyLanguageOverride];
         [[[UIAlertView alloc] initWithTitle:@"Language"
-                                    message:@"Restart Veteris to reload all localized screens."
+                                    message:@"Restart iPear Store to reload all localized screens."
                                    delegate:nil
                           cancelButtonTitle:NSLocalizedString(@"Ok", nil)
                           otherButtonTitles:nil] show];

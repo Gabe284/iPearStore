@@ -2987,7 +2987,7 @@
 					"$(PROJECT_DIR)/KSCrash",
 				);
 				OTHER_CFLAGS = "-DDEBUG=1";
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_NAME = iPearStore;
 				SDKROOT = iphoneos7.1;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				USER_HEADER_SEARCH_PATHS = "Veteris/md5 Veteris \"-I./Veteris/ActionSheetPicker\", Veteris/InAppSettingsKit/Models Veteris/InAppSettingsKit/Controllers Veteris/InAppSettingsKit/Views Veteris/Classes Veteris/Clutch \"-I./Veteris/Classes/../Clutch/minizip\", \"-I./Veteris/Classes/AppInfo\", \"-I./Veteris/Classes/AppListTableViewCell\", \"-I./Veteris/Classes/AppsTableViewController\", \"-I./Veteris/Classes/CategoriesTableViewController\", \"-I./Veteris/Classes/CategorySelectedViewController\", \"-I./Veteris/Classes/CrackTableViewCell\", \"-I./Veteris/Classes/CrackTableViewController\", \"-I./Veteris/Classes/CrackViewController\", \"-I./Veteris/Classes/FeaturedTableViewController\", \"-I./Veteris/Classes/SearchViewController\", \"-I./Veteris/Classes/SettingsTableViewController\", \"-I./Veteris/SVProgressHUD\", Veteris/BBHTTP Veteris/BBHTTP/Handlers Veteris/BBHTTP/Internal Veteris/Classes/HomeTableViewCell curl nanopb";
@@ -3031,7 +3031,7 @@
 					"-DNS_BLOCK_ASSERTIONS=1",
 					"-DDEBUG=0",
 				);
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_NAME = iPearStore;
 				SDKROOT = iphoneos7.1;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				USER_HEADER_SEARCH_PATHS = "Veteris/md5 Veteris \"-I./Veteris/ActionSheetPicker\", Veteris/InAppSettingsKit/Models Veteris/InAppSettingsKit/Controllers Veteris/InAppSettingsKit/Views Veteris/Classes Veteris/Clutch \"-I./Veteris/Classes/../Clutch/minizip\", \"-I./Veteris/Classes/AppInfo\", \"-I./Veteris/Classes/AppListTableViewCell\", \"-I./Veteris/Classes/AppsTableViewController\", \"-I./Veteris/Classes/CategoriesTableViewController\", \"-I./Veteris/Classes/CategorySelectedViewController\", \"-I./Veteris/Classes/CrackTableViewCell\", \"-I./Veteris/Classes/CrackTableViewController\", \"-I./Veteris/Classes/CrackViewController\", \"-I./Veteris/Classes/FeaturedTableViewController\", \"-I./Veteris/Classes/SearchViewController\", \"-I./Veteris/Classes/SettingsTableViewController\", \"-I./Veteris/SVProgressHUD\", Veteris/BBHTTP Veteris/BBHTTP/Handlers Veteris/BBHTTP/Internal Veteris/Classes/HomeTableViewCell curl nanopb";
